@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本欧洲独立网站_日欧精品买手店_原版服装独立设计品牌</title>
+<meta name="description" content="日本欧洲独立网站「日本欧洲独立网站」甄选东京与欧洲小众独立设计作品，提供正品直邮、尺码建议与会员服务，分享原版服装与独立设计品牌资讯。">
+<meta name="keywords" content="日本欧洲独立网站,日欧精品买手店,原版服装,独立设计品牌,小众设计师品牌">
+<meta name="author" content="日本欧洲独立网站">
+<meta property="og:title" content="日本欧洲独立网站_日欧精品买手店_原版服装独立设计品牌">
+<meta property="og:description" content="甄选东京与欧洲小众独立设计作品的原版服装买手平台，官方质检、原单直邮、退换无忧。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4f6b;
+  --brand-2:#2f7d8c;
+  --accent:#c96a2b;
+  --ink:#1d2226;
+  --muted:#5b6a72;
+  --line:#d8e2e6;
+  --bg:#f3f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,50,65,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;}
+.nav a{padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--muted);transition:background .2s,color .2s;}
+.nav a:hover,.nav a:focus-visible{background:#e3eef1;color:var(--brand);}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.5rem .7rem;font-size:.95rem;cursor:pointer;}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf2f4 0%,#f7fbfc 55%,#eef5f7 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{display:inline-block;background:#dcecef;color:var(--brand);font-size:.8rem;letter-spacing:2px;padding:.3rem .8rem;border-radius:999px;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.3;margin:.9rem 0 1rem;color:#12303d;}
+h1 span{color:var(--accent);}
+.hero p{color:var(--muted);margin:0 0 1.4rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-tag{
+  position:absolute;right:.8rem;bottom:.8rem;background:rgba(31,79,107,.92);color:#fff;
+  font-size:.8rem;padding:.4rem .8rem;border-radius:999px;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand);}
+.hero-stats div span{font-size:.82rem;color:var(--muted);}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+section:nth-of-type(even){background:#fbfdfd;}
+.section-head{max-width:820px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;color:#12303d;}
+.section-head p{color:var(--muted);margin:0;}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.78rem;text-transform:uppercase;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{padding-left:1.7rem;position:relative;margin-bottom:.6rem;color:#33434c;}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{flex:1 1 240px;min-width:200px;position:relative;}
+.search-box input{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--muted);padding:.4rem .9rem;border-radius:999px;
+  font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.05rem;margin:.2rem 0 .45rem;color:#12303d;}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0 0 .9rem;flex:1;}
+.card-meta{display:flex;gap:.5rem;align-items:center;font-size:.8rem;color:var(--accent);font-weight:700;}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini.liked{background:#fdeee2;border-color:var(--accent);color:var(--accent);font-weight:700;}
+.mini.saved{background:#e3eef1;border-color:var(--brand);color:var(--brand);font-weight:700;}
+.empty{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty.show{display:block;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.8rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:1rem 0 .4rem;font-size:1rem;color:#12303d;}
+.step p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:box-shadow .2s,transform .2s;}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .5rem;color:#12303d;}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:.7rem;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;}
+.faq summary{cursor:pointer;padding:.85rem 0;font-weight:700;color:#12303d;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand-2);font-weight:800;font-size:1.1rem;}
+.faq details[open] summary::after{content:"−";}
+.faq p{margin:0 0 .9rem;color:var(--muted);font-size:.93rem;}
+
+/* cta band */
+.band{
+  background:linear-gradient(135deg,var(--brand),#2a6a7e);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+}
+.band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.band p{margin:0;color:#d3e6ec;}
+.band .btn-primary{background:#fff;color:var(--brand);}
+
+/* footer */
+footer{background:#12303d;color:#c6d6dc;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.45rem;font-size:.9rem;}
+footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fb8c1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#12303d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .grid,.news-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .hero-grid,.about-grid{grid-template-columns:1fr;}
+  .grid,.news-grid,.steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .band{text-align:left;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日本欧洲独立网站 首页">
+      <span class="logo-mark" aria-hidden="true">日欧</span>日本欧洲独立网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌缘起</a>
+      <a href="#brands">独立设计品牌</a>
+      <a href="#process">选购流程</a>
+      <a href="#news">精选资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">TOKYO · EUROPE · SELECT SHOP</span>
+        <h1>日本欧洲独立网站<br>把原版服装 <span>独立设计品牌</span> 带到日常</h1>
+        <p>我们是专注日欧小众设计作品的买手平台，长期往返东京、巴黎与哥本哈根，收录原版服装与限量系列。每一件经由官方渠道采购、编号质检、独立包装后再直邮到家，让小众设计不再遥远。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#brands">浏览独立设计品牌</a>
+          <a class="btn btn-ghost" href="#process">了解选购流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>340+</strong><span>合作的独立设计品牌</span></div>
+          <div><strong>68,000</strong><span>件已交付的原版服装</span></div>
+          <div><strong>12</strong><span>年日欧买手采购经验</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="买手店内陈列的日本与欧洲独立设计服装与配饰" width="900" height="640" loading="eager">
+        <span class="hero-tag">当季东京首秀系列</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Our Story</span>
+        <h2>为什么值得信任一家日欧独立设计买手站</h2>
+        <p>独立设计品牌的价值，在于剪裁、面料与穿着者的关系。我们用最笨的方式，把这条链条上每一环都做扎实。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>日本欧洲独立网站起步于一次东京青山区的季节订货会。当时我们发现，许多工艺扎实、产量有限的独立设计品牌，因为不擅长跨境运营，很难被亚洲以外的消费者看到。于是我们决定以买手身份介入，直接与设计师工作室对接，一条系列一条系列地谈。</p>
+          <p>今天，我们把同样的做法延伸到欧洲：巴黎的手工皮革、安特卫普的廓形外套、斯德哥尔摩的羊毛针织，都能在同一个站点里被找到。原版服装的吊牌、洗标与防伪标识在入库时逐件核验，尺码实测数据随商品一同公开，减少跨境选购的不确定性。</p>
+          <ul class="check-list">
+            <li>官方渠道采购，保留原始吊牌与防潮包装</li>
+            <li>入库编号、拍照留档，订单可回溯</li>
+            <li>尺码顾问提供实测肩宽、胸围与衣长建议</li>
+            <li>支持换码与七天无理由，退换流程线上完成</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=70" alt="独立设计品牌服装在买手店内的挂陈细节" width="800" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="brands">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Collections</span>
+        <h2>本期上架的独立设计品牌与单品</h2>
+        <p>按地区与品类筛选，查看每一季从东京、巴黎、安特卫普与斯德哥尔摩带回的原版服装。点击标签或输入关键词即可实时过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索品牌或单品</label>
+          <input id="searchInput" type="search" placeholder="搜索品牌、品类或系列名称…">
+        </div>
+        <div class="tags" role="group" aria-label="品类筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="东京" aria-pressed="false">东京</button>
+          <button class="tag" data-tag="巴黎" aria-pressed="false">巴黎</button>
+          <button class="tag" data-tag="北欧" aria-pressed="false">北欧</button>
+          <button class="tag" data-tag="针织" aria-pressed="false">针织</button>
+          <button class="tag" data-tag="皮革" aria-pressed="false">皮革</button>
+        </div>
+      </div>
+
+      <div class="grid" id="brandGrid">
+        <article class="card" data-tags="东京 针织" data-title="Sora Atelier 东京原版针织开衫">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=700&q=70" alt="Sora Atelier 东京手工针织开衫的织物纹理" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">东京 · 针织</div>
+            <h3>Sora Atelier 手工针织开衫</h3>
+            <p>东京世田谷小型针织工坊出品，采用美利奴与羊绒混纺纱线，肩线自然下落，适合叠穿。每季仅生产两百余件。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">♡ 128</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="巴黎 皮革" data-title="Maison Lieve 巴黎植鞣皮革托特包">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=70" alt="Maison Lieve 巴黎植鞣皮革托特包的缝线与五金细节" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">巴黎 · 皮革</div>
+            <h3>Maison Lieve 植鞣皮革托特包</h3>
+            <p>巴黎十一区小批量制作，意大利植鞣牛皮，随使用时间形成独有色泽。内衬帆布可拆洗，容量适配通勤与短途出行。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="96">♡ 96</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="北欧 针织" data-title="Norr Studio 北欧羊毛套头衫">
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&q=70" alt="Norr Studio 北欧羊毛套头衫的罗纹领口与织纹" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">北欧 · 针织</div>
+            <h3>Norr Studio 羊毛套头衫</h3>
+            <p>斯德哥尔摩工作室设计，纱线来自当地农场，厚织结构保温而不臃肿，领口与袖口采用加固罗纹。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="143">♡ 143</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="东京 皮革" data-title="Kino Works 东京手工皮鞋">
+          <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=700&q=70" alt="Kino Works 东京手工皮鞋的鞋面走线与鞋底结构" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">东京 · 皮革</div>
+            <h3>Kino Works 手工德比鞋</h3>
+            <p>东京浅草制鞋作坊出品，沿条缝合工艺，鞋楦记录老客人的脚型数据。可选择加底与半码微调服务。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="77">♡ 77</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="巴黎 针织" data-title="Atelier Ru 巴黎廓形针织外套">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=70" alt="Atelier Ru 巴黎廓形针织外套的落肩剪裁" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">巴黎 · 针织</div>
+            <h3>Atelier Ru 廓形针织外套</h3>
+            <p>安特卫普制版、巴黎工作室成衣，落肩与宽袖设计，适合与衬衫叠穿。面料经过预缩处理，减少缩水风险。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="112">♡ 112</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="北欧 皮革" data-title="Fiord Leather 北欧植鞣小包">
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=70" alt="Fiord Leather 北欧植鞣小包的可调节肩带" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">北欧 · 皮革</div>
+            <h3>Fiord Leather 植鞣小包</h3>
+            <p>哥本哈根独立皮具品牌，双层皮革边油封边，肩带可拆卸。尺寸适合日常随身物品，亦可作为旅行证件包。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="88">♡ 88</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配到相关品牌或单品，换一个关键词试试，或点击“全部”查看所有上架系列。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How It Works</span>
+        <h2>从东京到你家：四步完成一次原版服装选购</h2>
+        <p>跨境买手最大的顾虑是尺码与真伪。我们把容易出问题的环节提前公开，让每一步都能被验证。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>下单与登记</h3>
+          <p>选择独立设计单品并填写尺码偏好，系统生成订单编号，同时开放设计师品牌建档查询。</p>
+        </div>
+        <div class="step">
+          <h3>官方渠道采购</h3>
+          <p>买手前往工作室或授权渠道取货，保留原始吊牌、包装与采购凭证，逐件拍照录入。</p>
+        </div>
+        <div class="step">
+          <h3>质检与包装</h3>
+          <p>核对面料成分、走线、五金与配件清单，按品类选择防潮、防压包装，并附实测尺码卡。</p>
+        </div>
+        <div class="step">
+          <h3>直邮与售后</h3>
+          <p>国际直邮到家，物流全程可查。收到后可申请换码或退换，线上提交即可获得处理方案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2>日欧独立设计品牌资讯与选品笔记</h2>
+        <p>记录工作室探访、面料趋势与季节订货会现场，帮助你在下单前更了解一件衣服的来历。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>东京青山秋季订货会：小批量针织的回潮</h3>
+          <p>今年秋季，东京多家独立设计品牌把产量压缩到两百件以内，面料从化学纤维回流到纱线可追溯的天然混纺。买手在会现场的手感记录显示，厚织结构正取代轻薄紧身款成为主流。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>巴黎皮革工作室探访：植鞣工艺为何更耐看</h3>
+          <p>我们走访了巴黎十一区一家只做小件的皮具工作室。设计师解释了植鞣牛皮随时间氧化的过程，并展示了边油与缝线密度的处理差异，这些细节直接决定了包袋的寿命。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-12">2026年9月12日</time>
+          <h3>北欧羊毛采购季：从农场到成衣的短链条</h3>
+          <p>斯德哥尔摩周边农场今年减少了染色工序，保留羊毛原色。设计师品牌因此把批次信息印在洗标上，消费者可以查到原料产地与捻纱批号，原版服装的透明程度进一步提高。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-08-05">2026年8月5日</time>
+          <h3>跨境尺码怎么选：三个实测数据比图表更准</h3>
+          <p>不同国家的版型差异常在肩宽与袖长上暴露。我们的尺码顾问记录了三千件成衣的实测数据，总结出「看肩宽、看胸围、看衣长」的选购顺序，并整理了常见误区。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-07-21">2026年7月21日</time>
+          <h3>手工鞋履的养护清单：从鞋楦到鞋撑</h3>
+          <p>东京制鞋作坊建议每穿三次就使用一次鞋撑，并定期补充皮革油脂。我们整理了不同鞋底材质的养护周期表，帮助延长手工鞋的穿着寿命。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-06-09">2026年6月9日</time>
+          <h3>买手视角：如何判断一件作品是否值得等待</h3>
+          <p>独立设计品牌的交付周期常常不短。我们从版型、工艺、面料稳定性与设计师执行记录四个维度，说明哪些等待是合理的，哪些风险需要提前沟通。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于日本欧洲独立网站的常见问题</h2>
+        <p>围绕真伪、尺码、物流与售后，整理了最常被问到的六个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>商品都是原版服装吗？如何验证真伪？</summary>
+          <p>所有单品均由买手通过品牌工作室或官方授权渠道采购，保留原始吊牌、洗标与包装。入库时逐件编号拍照，订单页面可查看采购批次信息，支持与实物核对。</p>
+        </details>
+        <details>
+          <summary>尺码怎么选？日本与欧洲版型差别大吗？</summary>
+          <p>日本版型通常偏短、袖长较收，欧洲版型肩宽更宽、衣长更长。我们在每件商品页提供肩宽、胸围、衣长的实测值，购买前建议先测量自己常穿衣服的对应数据，或联系尺码顾问核对。</p>
+        </details>
+        <details>
+          <summary>直邮需要多长时间，运费如何计算？</summary>
+          <p>东京仓发出一般为五至八个工作日，欧洲仓发出为七至十二个工作日。运费按包裹重量与目的地计算，结算页会显示预估时效与费用，合单订单可合并计费。</p>
+        </details>
+        <details>
+          <summary>支持换码或退换吗？</summary>
+          <p>未剪标、未经穿着且吊牌完整的商品支持七天无理由退换。尺码不合可在到货后申请换码，换码商品优先使用同批次库存，无库存时提供退款或等值调整方案。</p>
+        </details>
+        <details>
+          <summary>独立设计品牌为什么产量少、补货慢？</summary>
+          <p>多数独立设计品牌以工作室为单位生产，面料采购与手工工序决定了产能有限。部分系列售罄后不再补货，我们会在商品页标注是否可补货及预计时间。</p>
+        </details>
+        <details>
+          <summary>怎么知道新系列什么时候上架？</summary>
+          <p>我们按东京与欧洲订货季分批上架，可在页面底部的联系区提交邮箱订阅上架提醒，或在品牌筛选区收藏关注的独立设计品牌，上架后优先通知。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>订阅上架提醒，第一时间看到新系列</h2>
+          <p>留下邮箱，我们会在东京与欧洲订货季新货上架当天发送提醒，并附上尺码实测数据表。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="subscribeBtn">订阅上架提醒</button>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日本欧洲独立网站</h3>
+        <p style="font-size:.9rem;margin:0;color:#a9c1c9;">专注日欧小众独立设计作品的买手平台，提供原版服装、限量系列与官方质检直邮服务，让独立设计品牌走进日常衣橱。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#brands">独立设计品牌</a></li>
+          <li><a href="#process">选购流程</a></li>
+          <li><a href="#news">精选资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">上架提醒</a></li>
+          <li><a href="#process">退换说明</a></li>
+          <li><a href="#contact">尺码顾问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@riou-independent.com</li>
+          <li>东京工作室：世田谷区代泽</li>
+          <li>欧洲联络点：巴黎十一区</li>
+          <li>服务时间：周一至周六 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本欧洲独立网站 版权所有</span>
+      <span>原版服装 · 独立设计品牌 · 日欧精品买手店</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"日本欧洲独立网站",
+  "alternateName":"日欧独立设计买手站",
+  "description":"专注东京与欧洲小众独立设计作品的原版服装买手平台，提供官方质检、直邮与退换服务。",
+  "url":"https://riou-independent.com/",
+  "email":"hello@riou-independent.com",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["日本欧洲独立网站","独立设计品牌","原版服装","日欧精品买手店"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@riou-independent.com",
+    "availableLanguage":["zh-CN","ja","en"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本欧洲独立网站",
+  "url":"https://riou-independent.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://riou-independent.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter + search */
+  var grid = document.getElementById('brandGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var empty = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var cardTags = (card.getAttribute('data-tags') || '');
+      var tagOk = activeTag === 'all' || cardTags.indexOf(activeTag) > -1;
+      var qOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tags.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已点赞该单品' : '已取消点赞');
+    });
+  });
+
+  /* saves */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* subscribe */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('已记录订阅意向，新系列上架将发送提醒');
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
